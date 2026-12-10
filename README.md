@@ -52,16 +52,16 @@ CP352005_663380639-0_Section3/
 ### 1. การบ้าน (Assignments)
 
 |  รหัสงาน  | หัวข้องาน | ไฟล์ที่ส่ง |     สถานะ      |               โฟลเดอร์งาน                |
-| :-------: | :-------- | :--------: | :------------: | :--------------------------------------: |
-| **ASS01** | -         |     -      | ⚪ Not Started | [ASSIGNMENTS/ASS01/](ASSIGNMENTS/ASS01/) |
-| **ASS02** | -         |     -      | ⚪ Not Started | [ASSIGNMENTS/ASS02/](ASSIGNMENTS/ASS02/) |
+| :-------: | :-------- | :-------- | :------------: | :--------------------------------------: |
+| **ASS01** | เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง | `CP352005_ASS01_Report.pdf` | 🟢 Completed | [ASSIGNMENTS/ASS01/](ASSIGNMENTS/ASS01/) |
+| **ASS02** | การศึกษาโครงสร้างเครือข่ายและบันทึกผลการสังเกต | `CP352005_ASS02_Report.pdf`, `Week1_Sample1.pkt` | 🟢 Completed | [ASSIGNMENTS/ASS02/](ASSIGNMENTS/ASS02/) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 
 |  รหัสแลป  | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง |     สถานะ      |              โฟลเดอร์งาน               |
-| :-------: | :--------------- | :--------: | :------------: | :------------------------------------: |
-| **LAB01** | -                |     -      | ⚪ Not Started | [LABORATORY/LAB01/](LABORATORY/LAB01/) |
-| **LAB02** | -                |     -      | ⚪ Not Started | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
+| :-------: | :--------------- | :-------- | :------------: | :------------------------------------: |
+| **LAB01** | การสร้างและตรวจสอบการเชื่อมต่อเครือข่ายด้วย Cisco Packet Tracer | `CP352005_LAB01_Report.pdf`, `Topology_Lab01.pkt` | 🟢 Completed | [LABORATORY/LAB01/](LABORATORY/LAB01/) |
+| **LAB02** | -                | -         | ⚪ Not Started | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
 
 ### 3. กิจกรรมกลุ่ม (Group Activities)
 
