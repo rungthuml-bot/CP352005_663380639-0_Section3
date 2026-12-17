@@ -23,7 +23,9 @@ CP352005_663380639-0_Section3/
 ├── ASSIGNMENTS/                   # งานการบ้าน / งานที่ได้รับมอบหมาย
 │   ├── ASS01/                     # งานการบ้านชุดที่ 1
 │   │   └── .gitkeep
-│   └── ASS02/                     # งานการบ้านชุดที่ 2
+│   ├── ASS02/                     # งานการบ้านชุดที่ 2
+│   │   └── .gitkeep
+│   └── ASS03/                     # งานการบ้านชุดที่ 3
 │       └── .gitkeep
 ├── CERTIFICATE/                   # ใบประกาศนียบัตร / หลักสูตรอบรม
 │   └── .gitkeep
@@ -55,6 +57,7 @@ CP352005_663380639-0_Section3/
 | :-------: | :-------- | :-------- | :------------: | :--------------------------------------: |
 | **ASS01** | เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง | `CP352005_ASS01_Report.pdf` | 🟢 Completed | [ASSIGNMENTS/ASS01/](ASSIGNMENTS/ASS01/) |
 | **ASS02** | การศึกษาโครงสร้างเครือข่ายและบันทึกผลการสังเกต | `CP352005_ASS02_Report.pdf`, `Week1_Sample1.pkt` | 🟢 Completed | [ASSIGNMENTS/ASS02/](ASSIGNMENTS/ASS02/) |
+| **ASS03** | การกำหนดค่า IP และทดสอบการเชื่อมต่อข้ามเครือข่าย (Group 20) | `CP352005_ASS03_Report.pdf`, `Topology_ASS03.pkt` | 🟢 Completed | [ASSIGNMENTS/ASS03/](ASSIGNMENTS/ASS03/) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 
