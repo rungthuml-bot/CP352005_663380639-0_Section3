@@ -55,16 +55,17 @@ CP352005_663380639-0_Section3/
 
 |  รหัสงาน  | หัวข้องาน | ไฟล์ที่ส่ง |     สถานะ      |               โฟลเดอร์งาน                |
 | :-------: | :-------- | :-------- | :------------: | :--------------------------------------: |
-| **ASS01** | เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง | `CP352005_ASS01_Report.pdf` | 🟢 Completed | [ASSIGNMENTS/ASS01/](ASSIGNMENTS/ASS01/) |
+| **ASS01** | เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง (Networks that I Know in My Daily Life and My Dream Network) | `CP352005_ASS01_Report.pdf` | 🟢 Completed | [ASSIGNMENTS/ASS01/](ASSIGNMENTS/ASS01/) |
 | **ASS02** | การศึกษาโครงสร้างเครือข่ายและบันทึกผลการสังเกต | `CP352005_ASS02_Report.pdf`, `Week1_Sample1.pkt` | 🟢 Completed | [ASSIGNMENTS/ASS02/](ASSIGNMENTS/ASS02/) |
-| **ASS03** | การกำหนดค่า IP และทดสอบการเชื่อมต่อข้ามเครือข่าย (Group 20) | `CP352005_ASS03_Report.pdf`, `Topology_ASS03.pkt` | 🟢 Completed | [ASSIGNMENTS/ASS03/](ASSIGNMENTS/ASS03/) |
+| **ASS03** | build a not-simple network | `CP352005_ASS03_Report.pdf`, `Topology_ASS03.pkt` | 🟢 Completed | [ASSIGNMENTS/ASS03/](ASSIGNMENTS/ASS03/) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 
 |  รหัสแลป  | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง |     สถานะ      |              โฟลเดอร์งาน               |
 | :-------: | :--------------- | :-------- | :------------: | :------------------------------------: |
-| **LAB01** | การสร้างและตรวจสอบการเชื่อมต่อเครือข่ายด้วย Cisco Packet Tracer | `CP352005_LAB01_Report.pdf`, `Topology_Lab01.pkt` | 🟢 Completed | [LABORATORY/LAB01/](LABORATORY/LAB01/) |
-| **LAB02** | Secure & Scalable VLAN Design | `CP352005_LAB02_Report.pdf` | 🟢 Completed | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
+| **LAB01** | Complete Lab-Focused Teaching Package | `CP352005_LAB01_Report.pdf`, `Topology_Lab01.pkt` | 🟢 Completed | [LABORATORY/LAB01/](LABORATORY/LAB01/) |
+| **LAB02** | Secure & Scalable VLAN Design (Router-on-a-Stick) | `CP352005_LAB02_Report.pdf` | 🟢 Completed | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
+| **LAB03** | MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | - | ⚪ Not Started | - |
 
 ### 3. กิจกรรมกลุ่ม (Group Activities)
 
