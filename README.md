@@ -64,7 +64,7 @@ CP352005_663380639-0_Section3/
 |  รหัสแลป  | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง |     สถานะ      |              โฟลเดอร์งาน               |
 | :-------: | :--------------- | :-------- | :------------: | :------------------------------------: |
 | **LAB01** | การสร้างและตรวจสอบการเชื่อมต่อเครือข่ายด้วย Cisco Packet Tracer | `CP352005_LAB01_Report.pdf`, `Topology_Lab01.pkt` | 🟢 Completed | [LABORATORY/LAB01/](LABORATORY/LAB01/) |
-| **LAB02** | -                | -         | ⚪ Not Started | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
+| **LAB02** | Secure & Scalable VLAN Design | `CP352005_LAB02_Report.pdf` | 🟢 Completed | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
 
 ### 3. กิจกรรมกลุ่ม (Group Activities)
 
