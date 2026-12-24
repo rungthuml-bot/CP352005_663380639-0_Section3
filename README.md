@@ -34,7 +34,9 @@ CP352005_663380639-0_Section3/
 ├── LABORATORY/                    # งานปฏิบัติการในห้องเรียน (Lab)
 │   ├── LAB01/                     # ปฏิบัติการที่ 1
 │   │   └── .gitkeep
-│   └── LAB02/                     # ปฏิบัติการที่ 2
+│   ├── LAB02/                     # ปฏิบัติการที่ 2
+│   │   └── .gitkeep
+│   └── LAB03/                     # ปฏิบัติการที่ 3
 │       └── .gitkeep
 ├── .gitignore                     # กำหนดไฟล์ที่ไม่ต้องการติดตามใน Git
 └── README.md                      # ข้อมูลนักศึกษาและตารางติดตามสถานะการส่งงาน
@@ -65,7 +67,7 @@ CP352005_663380639-0_Section3/
 | :-------: | :--------------- | :-------- | :------------: | :------------------------------------: |
 | **LAB01** | Complete Lab-Focused Teaching Package | `CP352005_LAB01_Report.pdf`, `Topology_Lab01.pkt` | 🟢 Completed | [LABORATORY/LAB01/](LABORATORY/LAB01/) |
 | **LAB02** | Secure & Scalable VLAN Design (Router-on-a-Stick) | `CP352005_LAB02_Report.pdf` | 🟢 Completed | [LABORATORY/LAB02/](LABORATORY/LAB02/) |
-| **LAB03** | MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | - | ⚪ Not Started | - |
+| **LAB03** | MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | `CP352005_LAB03_Report.pdf` | 🟢 Completed | [LABORATORY/LAB03/](LABORATORY/LAB03/) |
 
 ### 3. กิจกรรมกลุ่ม (Group Activities)
 
