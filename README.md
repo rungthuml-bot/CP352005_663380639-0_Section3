@@ -30,6 +30,7 @@ CP352005_663380639-0_Section3/
 ├── CERTIFICATE/                   # ใบประกาศนียบัตร / หลักสูตรอบรม
 │   └── .gitkeep
 ├── GROUP_ACTIVITIES/              # กิจกรรมกลุ่มในรายวิชา
+│   ├── New_Network/               # โครงงาน New Network (HBN)
 │   └── .gitkeep
 ├── LABORATORY/                    # งานปฏิบัติการในห้องเรียน (Lab)
 │   ├── LAB01/                     # ปฏิบัติการที่ 1
@@ -72,8 +73,8 @@ CP352005_663380639-0_Section3/
 ### 3. กิจกรรมกลุ่ม (Group Activities)
 
 |     รายการ     | หัวข้อกิจกรรม | ไฟล์ที่ส่ง |     สถานะ      |              โฟลเดอร์งาน               |
-| :------------: | :------------ | :--------: | :------------: | :------------------------------------: |
-| **Activity 1** | -             |     -      | ⚪ Not Started | [GROUP_ACTIVITIES/](GROUP_ACTIVITIES/) |
+| :------------: | :------------ | :-------- | :------------: | :------------------------------------: |
+| **New_Network** | Human Body Network (HBN) | `AI_Playbook.pdf`, `Group_Discussion.pdf`, `Human_Body_Network_HBN.pdf`, `New_Application_HBN_Guardian.pdf`, `New_Network_Project.pdf`, `New_Protocol.pdf`, `New_Research.pdf`, `Presentation_Network.pdf`, `System_Architecture.pdf` | 🟢 Completed | [GROUP_ACTIVITIES/New_Network/](GROUP_ACTIVITIES/New_Network/) |
 
 ### 4. ใบประกาศนียบัตร (Certificates)
 
